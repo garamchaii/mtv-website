@@ -15,13 +15,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "South Point Public School, Muzaffarpur | CBSE School",
+  title: "Mother Teresa Vidyapeeth | Premium CBSE Co-Ed School",
   description:
-    "South Point Public School, Muzaffarpur is a premier CBSE school run & managed by Nirmala Devi Memorial Trust. Excellence in education since 1999.",
+    "Mother Teresa Vidyapeeth is a premier CBSE institution dedicated to academic excellence, character development, strong values, and holistic student growth.",
   openGraph: {
-    title: "South Point Public School, Muzaffarpur",
+    title: "Mother Teresa Vidyapeeth | Shaping Future Leaders",
     description:
-      "Premier CBSE school in Muzaffarpur committed to academic excellence and holistic development.",
+      "A nurturing environment committed to academic rigor, moral values, and modern innovation for future leaders.",
     type: "website",
   },
 };
@@ -36,7 +36,7 @@ export default function RootLayout({
       lang="en"
       className={`${geistSans.variable} ${geistMono.variable}`}
     >
-      <body className="font-sans flex flex-col min-h-screen">
+      <body className="font-sans flex flex-col min-h-screen bg-white selection:bg-blue-100 selection:text-blue-900">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
